@@ -1,0 +1,8 @@
+{
+    "/api/gestion": {
+        "target": "https://allpahousenyc-backend.onrender.com",
+        "secure": true,
+        "changeOrigin": true,
+        "logLevel": "debug"
+    }
+}

@@ -1,0 +1,108 @@
+.login-wrapper {
+  min-height: 100vh;
+  background: linear-gradient(135deg, rgba(28, 25, 23, 0.9) 0%, rgba(46, 46, 46, 0.92) 100%),
+    url('https://images.unsplash.com/photo-1496568816309-51d7c20e3b21?w=1920&q=80');
+  background-size: cover;
+  background-position: center;
+  background-blend-mode: multiply;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.login-card-container {
+  width: 100%;
+  max-width: 420px;
+}
+
+.login-card {
+  border-radius: 1.25rem;
+  box-shadow: 0 20px 60px rgba(166, 94, 46, 0.2);
+  background: #FAFAFA;
+}
+
+.login-icon {
+  font-size: 2.5rem;
+  display: block;
+  margin-bottom: 0.5rem;
+  color: #A65E2E;
+}
+
+.text-hotel {
+  color: #A65E2E;
+}
+
+.btn-hotel {
+  background: linear-gradient(135deg, #C4784A 0%, #A65E2E 100%);
+  border: none;
+  color: white;
+  border-radius: 0.5rem;
+  padding: 0.75rem;
+  font-weight: 600;
+  box-shadow: 0 4px 15px rgba(166, 94, 46, 0.35);
+  transition: all 0.3s ease;
+
+  &:hover {
+    background: linear-gradient(135deg, #A65E2E 0%, #7A4420 100%);
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(166, 94, 46, 0.45);
+  }
+
+  &:disabled {
+    background: #A65E2E;
+    opacity: 0.7;
+  }
+}
+
+.btn-outline-hotel {
+  border: 2px solid #A65E2E;
+  color: #A65E2E;
+  border-radius: 0.5rem;
+  padding: 0.75rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+
+  &:hover {
+    background-color: #A65E2E;
+    color: white;
+    transform: translateY(-2px);
+  }
+}
+
+.form-control,
+.input-group-text {
+  border-radius: 0.5rem;
+  border-color: #E7E5E4;
+}
+
+.form-control:focus {
+  border-color: #A65E2E;
+  box-shadow: 0 0 0 0.2rem rgba(166, 94, 46, 0.2);
+}
+
+.input-group .form-control {
+  border-top-left-radius: 0;
+  border-bottom-left-radius: 0;
+}
+
+.input-group .input-group-text {
+  border-top-right-radius: 0;
+  border-bottom-right-radius: 0;
+  color: #A65E2E;
+}
+
+.input-group .btn {
+  border-top-left-radius: 0;
+  border-bottom-left-radius: 0;
+}
+
+.invalid-feedback {
+  font-size: 0.8rem;
+}
+
+.form-check-input:checked {
+  background-color: #A65E2E;
+  border-color: #A65E2E;
+}

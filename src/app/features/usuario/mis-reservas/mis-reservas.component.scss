@@ -1,0 +1,70 @@
+.text-hotel {
+  color: #A65E2E;
+}
+
+.btn-hotel {
+  background: linear-gradient(135deg, #C4784A 0%, #A65E2E 100%);
+  border: none;
+  color: white;
+  box-shadow: 0 4px 15px rgba(166, 94, 46, 0.35);
+  transition: all 0.3s ease;
+
+  &:hover {
+    background: linear-gradient(135deg, #A65E2E 0%, #8B4D26 100%);
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(166, 94, 46, 0.45);
+  }
+}
+
+.btn-outline-hotel {
+  border: 2px solid #A65E2E;
+  color: #A65E2E;
+  transition: all 0.3s ease;
+
+  &:hover {
+    background-color: #A65E2E;
+    color: white;
+    transform: translateY(-2px);
+  }
+}
+
+.reserva-card {
+  border-radius: 1rem;
+  overflow: hidden;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  border: 1px solid rgba(166, 94, 46, 0.1);
+
+  &:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 40px rgba(166, 94, 46, 0.15) !important;
+  }
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+
+  i {
+    font-size: 1.25rem;
+    color: #A65E2E;
+  }
+}
+
+.rounded-start {
+  border-top-left-radius: 1rem !important;
+  border-bottom-left-radius: 1rem !important;
+}
+
+.badge.bg-success {
+  background-color: #4E6B5C !important;
+}
+
+.badge.bg-warning {
+  background-color: #f59e0b !important;
+}
+
+.badge.bg-info {
+  background-color: #A65E2E !important;
+}

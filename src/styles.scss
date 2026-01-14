@@ -1,0 +1,668 @@
+/* ============================================================
+   � ESTILOS GLOBALES - ALLPAHOUSENYC
+   Hotel Boutique Ecuatoriano en Nueva York
+   Tradición Andina + Elegancia Urbana
+   ============================================================ */
+
+/* Bootstrap imports */
+@import "bootstrap/scss/bootstrap";
+@import "bootstrap-icons/font/bootstrap-icons.css";
+
+/* ==================== VARIABLES CSS - ALLPAHOUSENYC ==================== */
+:root {
+  /* Primary - Terracota Andina */
+  --color-hotel: #A65E2E;
+  --color-hotel-dark: #7A4420;
+  --color-hotel-light: #C4784A;
+  --color-hotel-lighter: #D4956E;
+  --color-hotel-accent: #E8B896;
+  
+  /* Secondary - Verde Musgo */
+  --verde-musgo: #4E6B5C;
+  --verde-musgo-dark: #3A5245;
+  --verde-musgo-light: #6A8B7A;
+  
+  /* Neutrals - Gris Urbano */
+  --gris-urbano: #2E2E2E;
+  --gris-urbano-light: #4A4A4A;
+  
+  /* Backgrounds - Tonos Cálidos */
+  --beige-artesanal: #F4EFEA;
+  --blanco-calido: #FAFAFA;
+  
+  /* Gradientes AllpaHouse */
+  --gradient-primary: linear-gradient(135deg, #C4784A 0%, #A65E2E 100%);
+  --gradient-warm: linear-gradient(135deg, #D4956E 0%, #C4784A 100%);
+  --gradient-earth: linear-gradient(135deg, #A65E2E 0%, #7A4420 100%);
+  --gradient-verde: linear-gradient(135deg, #6A8B7A 0%, #4E6B5C 100%);
+
+  /* Typography - Elegante + Legible */
+  --font-primary: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-headings: 'Playfair Display', Georgia, serif;
+  
+  /* Backgrounds */
+  --bg-primary: var(--blanco-calido);
+  --bg-secondary: var(--beige-artesanal);
+  --bg-tertiary: #EDE8E3;
+
+  /* Grays */
+  --gray-50: #FAFAF9;
+  --gray-100: #F5F5F4;
+  --gray-200: #E7E5E4;
+  --gray-300: #D6D3D1;
+  --gray-400: #A8A29E;
+  --gray-500: #78716C;
+  --gray-600: #57534E;
+  --gray-700: #44403C;
+  --gray-800: #292524;
+  --gray-900: #1C1917;
+
+  /* Bootstrap Override */
+  --bs-primary: #A65E2E !important;
+  --bs-primary-rgb: 166, 94, 46 !important;
+  --bs-success: #4E6B5C !important;
+  --bs-info: #C4784A !important;
+}
+
+/* ==================== GLOBAL STYLES ==================== */
+body {
+  font-family: var(--font-primary);
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--gris-urbano);
+  background-color: var(--bg-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-headings);
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--gris-urbano);
+  letter-spacing: -0.01em;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Selection */
+::selection {
+  background-color: rgba(166, 94, 46, 0.2);
+  color: var(--color-hotel-dark);
+}
+
+/* Focus visible para accesibilidad */
+:focus-visible {
+  outline: 2px solid var(--color-hotel);
+  outline-offset: 2px;
+}
+
+/* ==================== UTILITY CLASSES ==================== */
+.text-hotel {
+  color: var(--color-hotel);
+}
+
+.text-hotel-light {
+  color: var(--color-hotel-accent);
+}
+
+.text-verde {
+  color: var(--verde-musgo);
+}
+
+.bg-hotel {
+  background-color: var(--color-hotel);
+}
+
+.bg-hotel-gradient {
+  background: var(--gradient-primary);
+}
+
+.bg-beige {
+  background-color: var(--beige-artesanal);
+}
+
+.bg-verde {
+  background-color: var(--verde-musgo);
+}
+
+/* ==================== BUTTONS ==================== */
+.btn-hotel {
+  background: var(--gradient-primary);
+  border: none;
+  color: white;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(166, 94, 46, 0.35);
+
+  &:hover, &:focus {
+    background: var(--gradient-earth);
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(166, 94, 46, 0.45);
+  }
+
+  &:active {
+    transform: translateY(0);
+  }
+
+  &:disabled {
+    background: var(--color-hotel);
+    opacity: 0.65;
+  }
+}
+
+.btn-outline-hotel {
+  border: 2px solid var(--color-hotel);
+  color: var(--color-hotel);
+  background: transparent;
+  font-weight: 600;
+  transition: all 0.3s ease;
+
+  &:hover, &:focus {
+    background-color: var(--color-hotel);
+    border-color: var(--color-hotel);
+    color: white;
+    transform: translateY(-2px);
+  }
+}
+
+.btn-verde {
+  background: var(--gradient-verde);
+  border: none;
+  color: white;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(78, 107, 92, 0.35);
+
+  &:hover, &:focus {
+    background: linear-gradient(135deg, #4E6B5C 0%, #3A5245 100%);
+    color: white;
+    transform: translateY(-2px);
+  }
+}
+
+/* Bootstrap primary override */
+.btn-primary {
+  background-color: var(--color-hotel) !important;
+  border-color: var(--color-hotel) !important;
+  
+  &:hover, &:focus, &:active {
+    background-color: var(--color-hotel-dark) !important;
+    border-color: var(--color-hotel-dark) !important;
+  }
+}
+
+.btn-outline-primary {
+  border-color: var(--color-hotel) !important;
+  color: var(--color-hotel) !important;
+  
+  &:hover, &:focus {
+    background-color: var(--color-hotel) !important;
+    color: white !important;
+  }
+}
+
+.btn-success {
+  background-color: var(--verde-musgo) !important;
+  border-color: var(--verde-musgo) !important;
+}
+
+/* ==================== FORM CONTROLS ==================== */
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--color-hotel);
+  box-shadow: 0 0 0 0.25rem rgba(166, 94, 46, 0.25);
+}
+
+.form-check-input:checked {
+  background-color: var(--color-hotel);
+  border-color: var(--color-hotel);
+}
+
+/* ==================== CARDS ==================== */
+.card {
+  border: none;
+  border-radius: 1rem;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  box-shadow: 0 15px 40px rgba(166, 94, 46, 0.12);
+}
+
+/* ==================== CUSTOM SCROLLBAR ==================== */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--beige-artesanal);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-hotel);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-hotel-dark);
+}
+
+/* ==================== ANIMATIONS AVANZADAS ==================== */
+.fade-in {
+  animation: fadeIn 0.3s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes bounceIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.3);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+  70% {
+    transform: scale(0.9);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+@keyframes rotateIn {
+  from {
+    opacity: 0;
+    transform: rotate(-180deg) scale(0.5);
+  }
+  to {
+    opacity: 1;
+    transform: rotate(0) scale(1);
+  }
+}
+
+@keyframes glowPulse {
+  0%, 100% {
+    box-shadow: 0 0 5px rgba(166, 94, 46, 0.3);
+  }
+  50% {
+    box-shadow: 0 0 25px rgba(166, 94, 46, 0.6);
+  }
+}
+
+@keyframes borderDance {
+  0% {
+    border-color: var(--color-hotel);
+  }
+  33% {
+    border-color: var(--verde-musgo);
+  }
+  66% {
+    border-color: var(--color-hotel-light);
+  }
+  100% {
+    border-color: var(--color-hotel);
+  }
+}
+
+@keyframes gradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* Clases de animación reutilizables */
+.animate-fadeInUp {
+  animation: fadeInUp 0.6s ease-out forwards;
+}
+
+.animate-slideInLeft {
+  animation: slideInLeft 0.6s ease-out forwards;
+}
+
+.animate-slideInRight {
+  animation: slideInRight 0.6s ease-out forwards;
+}
+
+.animate-scaleIn {
+  animation: scaleIn 0.5s ease-out forwards;
+}
+
+.animate-bounceIn {
+  animation: bounceIn 0.8s ease-out forwards;
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+.animate-pulse {
+  animation: pulse 2s ease-in-out infinite;
+}
+
+.animate-glow {
+  animation: glowPulse 2s ease-in-out infinite;
+}
+
+/* Delays para animaciones escalonadas */
+.delay-100 { animation-delay: 0.1s; opacity: 0; }
+.delay-200 { animation-delay: 0.2s; opacity: 0; }
+.delay-300 { animation-delay: 0.3s; opacity: 0; }
+.delay-400 { animation-delay: 0.4s; opacity: 0; }
+.delay-500 { animation-delay: 0.5s; opacity: 0; }
+.delay-600 { animation-delay: 0.6s; opacity: 0; }
+.delay-700 { animation-delay: 0.7s; opacity: 0; }
+
+/* Hover effects */
+.hover-lift {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hover-lift:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(166, 94, 46, 0.2);
+}
+
+.hover-scale {
+  transition: transform 0.3s ease;
+}
+
+.hover-scale:hover {
+  transform: scale(1.05);
+}
+
+.hover-rotate {
+  transition: transform 0.3s ease;
+}
+
+.hover-rotate:hover {
+  transform: rotate(5deg);
+}
+
+/* Image specific animations */
+.img-hover-zoom {
+  overflow: hidden;
+}
+
+.img-hover-zoom img {
+  transition: transform 0.5s ease;
+}
+
+.img-hover-zoom:hover img {
+  transform: scale(1.1);
+}
+
+.img-hover-tilt {
+  transition: transform 0.4s ease;
+  transform-style: preserve-3d;
+}
+
+.img-hover-tilt:hover {
+  transform: perspective(1000px) rotateY(10deg) rotateX(5deg);
+}
+
+/* ==================== LOADING SPINNER ==================== */
+.spinner-border {
+  color: var(--color-hotel);
+}
+
+.spinner-border.text-primary {
+  color: var(--color-hotel) !important;
+}
+
+/* ==================== ALERTS ==================== */
+.alert {
+  border-radius: 0.75rem;
+  border: none;
+}
+
+.alert-primary {
+  background-color: rgba(166, 94, 46, 0.1);
+  border-color: var(--color-hotel);
+  color: var(--color-hotel-dark);
+}
+
+.alert-success {
+  background-color: rgba(78, 107, 92, 0.1);
+  border-color: var(--verde-musgo);
+  color: var(--verde-musgo-dark);
+}
+
+/* ==================== TABLES ==================== */
+.table {
+  border-radius: 0.75rem;
+  overflow: hidden;
+}
+
+.table thead {
+  background-color: var(--bg-secondary);
+}
+
+/* ==================== BADGES ==================== */
+.badge.bg-primary {
+  background-color: var(--color-hotel) !important;
+}
+
+.badge.bg-success {
+  background-color: var(--verde-musgo) !important;
+}
+
+.badge.text-primary {
+  color: var(--color-hotel) !important;
+}
+
+/* ==================== PAGINATION ==================== */
+.page-link {
+  color: var(--color-hotel);
+}
+
+.page-item.active .page-link {
+  background-color: var(--color-hotel);
+  border-color: var(--color-hotel);
+}
+
+.page-link:hover {
+  color: var(--color-hotel-dark);
+  background-color: var(--beige-artesanal);
+}
+
+/* ==================== DROPDOWN ==================== */
+.dropdown-menu {
+  border: none;
+  box-shadow: 0 10px 40px rgba(166, 94, 46, 0.12);
+  border-radius: 12px;
+  animation: dropdownFadeIn 0.25s ease-out;
+}
+
+@keyframes dropdownFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.dropdown-item.active,
+.dropdown-item:active {
+  background-color: var(--color-hotel);
+}
+
+.dropdown-item:hover {
+  background: rgba(166, 94, 46, 0.08);
+  color: var(--color-hotel);
+}
+
+/* ==================== LINKS ==================== */
+a {
+  color: var(--color-hotel);
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+a:hover {
+  color: var(--color-hotel-dark);
+}
+
+.text-primary {
+  color: var(--color-hotel) !important;
+}
+
+/* ==================== NAV TABS ==================== */
+.nav-tabs .nav-link.active {
+  color: var(--color-hotel);
+  border-bottom-color: var(--color-hotel);
+}
+
+.nav-tabs .nav-link:hover {
+  color: var(--color-hotel);
+}
+
+/* ==================== PROGRESS BARS ==================== */
+.progress-bar {
+  background-color: var(--color-hotel);
+}
+
+/* ==================== ACCORDION ==================== */
+.accordion-button:not(.collapsed) {
+  background-color: rgba(166, 94, 46, 0.1);
+  color: var(--color-hotel);
+}
+
+.accordion-button:focus {
+  box-shadow: 0 0 0 0.25rem rgba(166, 94, 46, 0.25);
+}
+
+/* ==================== LIST GROUP ==================== */
+.list-group-item.active {
+  background-color: var(--color-hotel);
+  border-color: var(--color-hotel);
+}
+
+/* ==================== BREADCRUMB ==================== */
+.breadcrumb-item.active {
+  color: var(--color-hotel);
+}
+
+/* ==================== MODALS ==================== */
+.modal-header.bg-primary,
+.modal-header.bg-hotel {
+  background: var(--gradient-primary) !important;
+}
+
+/* ==================== FOOTER ALLPAHOUSENYC ==================== */
+.footer-allpa {
+  background: var(--gris-urbano);
+  color: rgba(255, 255, 255, 0.8);
+  padding: 4rem 0 2rem;
+}
+
+.footer-allpa h5 {
+  color: var(--color-hotel-accent);
+  font-family: var(--font-headings);
+  margin-bottom: 1.5rem;
+}
+
+.footer-allpa a {
+  color: rgba(255, 255, 255, 0.7);
+  transition: all 0.3s ease;
+}
+
+.footer-allpa a:hover {
+  color: var(--color-hotel-accent);
+  padding-left: 5px;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 2rem;
+  margin-top: 3rem;
+}

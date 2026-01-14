@@ -1,0 +1,85 @@
+.text-hotel {
+  color: #A65E2E;
+}
+
+.btn-hotel {
+  background: linear-gradient(135deg, #C4784A 0%, #A65E2E 100%);
+  border: none;
+  color: white;
+  box-shadow: 0 4px 15px rgba(166, 94, 46, 0.35);
+  transition: all 0.3s ease;
+
+  &:hover {
+    background: linear-gradient(135deg, #A65E2E 0%, #8B4D26 100%);
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(166, 94, 46, 0.45);
+  }
+
+  &:disabled {
+    opacity: 0.7;
+  }
+}
+
+.btn-outline-hotel {
+  border: 2px solid #A65E2E;
+  color: #A65E2E;
+  transition: all 0.3s ease;
+
+  &:hover {
+    background-color: #A65E2E;
+    color: white;
+    transform: translateY(-2px);
+  }
+}
+
+.table {
+  th {
+    font-weight: 600;
+    font-size: 0.875rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #A65E2E;
+    background: rgba(166, 94, 46, 0.05);
+  }
+
+  td {
+    vertical-align: middle;
+  }
+}
+
+.card {
+  border: 1px solid rgba(166, 94, 46, 0.1);
+  box-shadow: 0 4px 20px rgba(166, 94, 46, 0.1);
+}
+
+.modal-backdrop {
+  z-index: 1050;
+}
+
+.modal {
+  z-index: 1055;
+}
+
+.badge.bg-success {
+  background-color: #4E6B5C !important;
+}
+
+.badge.bg-warning {
+  background-color: #f59e0b !important;
+}
+
+.page-link {
+  color: #A65E2E;
+
+  &:hover {
+    background-color: #A65E2E;
+    border-color: #A65E2E;
+    color: white;
+  }
+}
+
+.page-item.active .page-link {
+  background-color: #A65E2E;
+  border-color: #A65E2E;
+}
